@@ -28,7 +28,7 @@ feature_group ("access")
     |
     | Reference to Version container of Actor playing the role.
     |
-    prop performer : PARTY_REF ;
+    prop performer :? ACTOR_REF ;
 
     |
     | The capabilities of this role.

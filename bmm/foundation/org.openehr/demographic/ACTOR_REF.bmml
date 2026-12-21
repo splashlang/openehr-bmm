@@ -1,0 +1,18 @@
++---------------------------------------------------------------------------------
+|    description:: PARTY_REF class definition
+|    keywords::    openEHR Base Types model
+|    author::      Thomas Beale <thomas.beale@ArsSemantica.com>
+|    support::     https://openehr.atlassian.net/issues/
+|    copyright::   Copyright (c) 2026- openEHR Foundation <http://www.openEHR.org>
+|    license::     Apache 2.0 <http://www.apache.org/licenses/LICENSE-2.0.html>
++---------------------------------------------------------------------------------
+
+import org.openehr:representation;
+
+|
+| Identifier for ACTORs in a demographic or identity service.
+|
+class ACTOR_REF
+    is_a OBJECT_REF<ACTOR>
+
+end
