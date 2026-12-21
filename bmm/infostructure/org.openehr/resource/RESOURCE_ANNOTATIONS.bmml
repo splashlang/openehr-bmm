@@ -17,7 +17,7 @@ import org.openehr:representation;
 |
 | Example instance, showing the documentation structure.
 |
-| ----
+| ```json
 | {[
 |     "en": {[
 |         "/data[id2]": {[
@@ -30,7 +30,7 @@ import org.openehr:representation;
 |         ]}
 |     ]}
 | ]}
-| ----
+| ```
 |
 class RESOURCE_ANNOTATIONS
 
