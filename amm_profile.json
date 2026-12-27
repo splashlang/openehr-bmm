@@ -4,9 +4,9 @@
         "terminology_issuer": "openehr",
         "code_sets_issuer": "openehr"
     },
-    "archetype_parent_class": "LOCATABLE",
-    "archetype_data_value_parent_class": "DATA_VALUE",
-    "archetype_visualise_descendants_of": "ITEM",
+    "locatable_class": "LOCATABLE",
+    "data_value_class": "DATA_VALUE",
+    "info_item_class": "ELEMENT",
     "term_representation_classes": [],
     "aom_rm_type_mappings": {
         "Terminology_code": {
