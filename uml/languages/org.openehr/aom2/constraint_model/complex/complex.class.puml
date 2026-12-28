@@ -6,6 +6,8 @@ skinparam citedClassColor #FDFDFD
 
 C_ATTRIBUTE_TUPLE -[#gray]up-|> C_SECOND_ORDER
 
+CONSTRAINT_STATUS -[#gray]up-|> Enumeration_Integer
+
 C_OBJECT -[#gray]up-|> ARCHETYPE_CONSTRAINT
 
 C_ATTRIBUTE -[#gray]up-|> ARCHETYPE_CONSTRAINT
@@ -136,13 +138,11 @@ abstract class "languages.aom2.constraint_model.\nARCHETYPE_CONSTRAINT" as ARCHE
 }
 class "languages.aom2.constraint_model.primitive.\nC_STRING" as C_STRING  [[bmm:languages.aom2.constraint_model.primitive/C_STRING]] #FDFDFD {
 }
-class "representation.builtin_types.primitive_types.\nInteger" as Integer  [[bmm:representation.builtin_types.primitive_types/Integer]] #FDFDFD {
-}
-abstract class "representation.builtin_types.\nEnumeration<T>" as Enumeration  [[bmm:representation.builtin_types/Enumeration]] #FDFDFD {
-}
 class "languages.bel.statement.\nASSERTION" as ASSERTION  [[bmm:languages.bel.statement/ASSERTION]] #FDFDFD {
 }
 abstract class "languages.aom2.constraint_model.primitive.\nC_PRIMITIVE_OBJECT" as C_PRIMITIVE_OBJECT  [[bmm:languages.aom2.constraint_model.primitive/C_PRIMITIVE_OBJECT]] #FDFDFD {
+}
+abstract class "representation.builtin_types.\nEnumeration<Integer>" as Enumeration_Integer  [[bmm:representation.builtin_types/Enumeration]] #FDFDFD {
 }
 
 C_ATTRIBUTE_TUPLE *--> "0..* tuples" C_PRIMITIVE_TUPLE

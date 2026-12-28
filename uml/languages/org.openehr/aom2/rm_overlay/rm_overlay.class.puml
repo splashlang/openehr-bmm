@@ -4,6 +4,8 @@ skinparam groupInheritance 2
 skinparam citedClassColor #FDFDFD
 
 
+VISIBILITY_TYPE -[#gray]up-|> Enumeration_String
+
 class RM_ATTRIBUTE_VISIBILITY [[bmm:languages.aom2.rm_overlay/RM_ATTRIBUTE_VISIBILITY]] {
         .. access ..
         alias :? Terminology_code
@@ -18,9 +20,7 @@ enum VISIBILITY_TYPE [[bmm:languages.aom2.rm_overlay/VISIBILITY_TYPE]] {
 class RM_OVERLAY [[bmm:languages.aom2.rm_overlay/RM_OVERLAY]] {
         .. access ..
 }
-class "representation.builtin_types.primitive_types.\nString" as String  [[bmm:representation.builtin_types.primitive_types/String]] #FDFDFD {
-}
-abstract class "representation.builtin_types.\nEnumeration<T>" as Enumeration  [[bmm:representation.builtin_types/Enumeration]] #FDFDFD {
+abstract class "representation.builtin_types.\nEnumeration<String>" as Enumeration_String  [[bmm:representation.builtin_types/Enumeration]] #FDFDFD {
 }
 
 RM_ATTRIBUTE_VISIBILITY *--> "0..1 visibility" VISIBILITY_TYPE

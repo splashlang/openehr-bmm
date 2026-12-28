@@ -25,10 +25,6 @@ class EXTRACT_REQUEST [[bmm:domain-healthcare.ehr_extract.common/EXTRACT_REQUEST
         uid : HIER_OBJECT_ID
         .. infrastructure ..
         parent : LOCATABLE
-        item_at_path(a_path: String): Any
-        items_at_path(a_path: String): List<Any>
-        path_exists(a_path: String): Boolean
-        path_of_item(a_loc: PATHABLE): String
 }
 
 class EXTRACT_FOLDER [[bmm:domain-healthcare.ehr_extract.common/EXTRACT_FOLDER]] {
@@ -50,19 +46,11 @@ class EXTRACT_ACTION_REQUEST [[bmm:domain-healthcare.ehr_extract.common/EXTRACT_
         uid : HIER_OBJECT_ID
         .. infrastructure ..
         parent : LOCATABLE
-        item_at_path(a_path: String): Any
-        items_at_path(a_path: String): List<Any>
-        path_exists(a_path: String): Boolean
-        path_of_item(a_loc: PATHABLE): String
 }
 
 class EXTRACT_CHAPTER [[bmm:domain-healthcare.ehr_extract.common/EXTRACT_CHAPTER]] {
         .. access ..
         .. infrastructure ..
-        item_at_path(a_path: String): Any
-        items_at_path(a_path: String): List<Any>
-        path_exists(a_path: String): Boolean
-        path_of_item(a_loc: PATHABLE): String
 }
 
 class EXTRACT_MANIFEST [[bmm:domain-healthcare.ehr_extract.common/EXTRACT_MANIFEST]] {
@@ -111,10 +99,6 @@ abstract class EXTRACT_CONTENT_ITEM [[bmm:domain-healthcare.ehr_extract.common/E
 abstract class EXTRACT_ITEM [[bmm:domain-healthcare.ehr_extract.common/EXTRACT_ITEM]] {
         .. infrastructure ..
         parent : LOCATABLE
-        item_at_path(a_path: String): Any
-        items_at_path(a_path: String): List<Any>
-        path_exists(a_path: String): Boolean
-        path_of_item(a_loc: PATHABLE): String
 }
 
 class EXTRACT [[bmm:domain-healthcare.ehr_extract.common/EXTRACT]] {
@@ -125,10 +109,6 @@ class EXTRACT [[bmm:domain-healthcare.ehr_extract.common/EXTRACT]] {
         sequence_nr : Integer
         .. infrastructure ..
         parent : LOCATABLE
-        item_at_path(a_path: String): Any
-        items_at_path(a_path: String): List<Any>
-        path_exists(a_path: String): Boolean
-        path_of_item(a_loc: PATHABLE): String
 }
 
 class EXTRACT_UPDATE_SPEC [[bmm:domain-healthcare.ehr_extract.common/EXTRACT_UPDATE_SPEC]] {

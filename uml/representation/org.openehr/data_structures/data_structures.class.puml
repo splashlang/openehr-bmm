@@ -39,10 +39,6 @@ ITEM_TABLE -[#gray]up-|> ITEM_STRUCTURE
 abstract class ITEM [[bmm:representation.data_structures/ITEM]] {
         .. infrastructure ..
         parent : LOCATABLE
-        item_at_path(a_path: String): Any
-        items_at_path(a_path: String): List<Any>
-        path_exists(a_path: String): Boolean
-        path_of_item(a_loc: PATHABLE): String
 }
 
 class ELEMENT [[bmm:representation.data_structures/ELEMENT]] {
@@ -69,10 +65,6 @@ abstract class DATA_STRUCTURE [[bmm:representation.data_structures/DATA_STRUCTUR
         as_hierarchy: ITEM
         .. infrastructure ..
         parent : LOCATABLE
-        item_at_path(a_path: String): Any
-        items_at_path(a_path: String): List<Any>
-        path_exists(a_path: String): Boolean
-        path_of_item(a_loc: PATHABLE): String
 }
 
 abstract class EVENT<T:ITEM_STRUCTURE> [[bmm:representation.data_structures/EVENT]] {
@@ -82,10 +74,6 @@ abstract class EVENT<T:ITEM_STRUCTURE> [[bmm:representation.data_structures/EVEN
         .. access ..
         offset: DV_DURATION
         .. infrastructure ..
-        item_at_path(a_path: String): Any
-        items_at_path(a_path: String): List<Any>
-        path_exists(a_path: String): Boolean
-        path_of_item(a_loc: PATHABLE): String
 }
 
 class ITEM_SINGLE [[bmm:representation.data_structures/ITEM_SINGLE]] {

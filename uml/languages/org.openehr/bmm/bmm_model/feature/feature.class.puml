@@ -4,7 +4,11 @@ skinparam groupInheritance 2
 skinparam citedClassColor #FDFDFD
 
 
+BMM_OPERATOR_POSITION -[#gray]up-|> Enumeration_String
+
 BMM_FEATURE -[#gray]up-|> BMM_FORMAL_ELEMENT
+
+BMM_PARAMETER_DIRECTION -[#gray]up-|> Enumeration_String
 
 BMM_VARIABLE -[#gray]up-|> BMM_FORMAL_ELEMENT
 
@@ -154,15 +158,13 @@ class "languages.bmm.bmm_model.statement.\nBMM_ASSERTION" as BMM_ASSERTION  [[bm
 }
 abstract class "languages.bmm.bmm_model.statement.\nBMM_ROUTINE_DEFINITION" as BMM_ROUTINE_DEFINITION  [[bmm:languages.bmm.bmm_model.statement/BMM_ROUTINE_DEFINITION]] #FDFDFD {
 }
-class "representation.builtin_types.primitive_types.\nString" as String  [[bmm:representation.builtin_types.primitive_types/String]] #FDFDFD {
-}
-abstract class "representation.builtin_types.\nEnumeration<T>" as Enumeration  [[bmm:representation.builtin_types/Enumeration]] #FDFDFD {
-}
 abstract class "languages.bmm.bmm_model.model.\nBMM_FORMAL_ELEMENT" as BMM_FORMAL_ELEMENT  [[bmm:languages.bmm.bmm_model.model/BMM_FORMAL_ELEMENT]] #FDFDFD {
 }
 class "languages.bmm.bmm_model.class.\nBMM_FEATURE_GROUP" as BMM_FEATURE_GROUP  [[bmm:languages.bmm.bmm_model.class/BMM_FEATURE_GROUP]] #FDFDFD {
 }
 abstract class "languages.bmm.bmm_model.value.\nBMM_LITERAL_VALUE<T:BMM_TYPE>" as BMM_LITERAL_VALUE  [[bmm:languages.bmm.bmm_model.value/BMM_LITERAL_VALUE]] #FDFDFD {
+}
+abstract class "representation.builtin_types.\nEnumeration<String>" as Enumeration_String  [[bmm:representation.builtin_types/Enumeration]] #FDFDFD {
 }
 
 BMM_ROUTINE *--> "0..* parameters" BMM_PARAMETER

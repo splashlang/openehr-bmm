@@ -4,6 +4,8 @@ skinparam groupInheritance 2
 skinparam citedClassColor #FDFDFD
 
 
+OPERATOR_KIND -[#gray]up-|> Enumeration_String
+
 EXPRESSION -[#gray]up-|> EXPR_VALUE
 
 EXTERNAL_QUERY -[#gray]up-|> EXPR_VALUE
@@ -105,11 +107,9 @@ class EXPR_VALUE_REF [[bmm:languages.bel.expression/EXPR_VALUE_REF]] {
 class EXPR_FUNCTION_CALL [[bmm:languages.bel.expression/EXPR_FUNCTION_CALL]] {
         .. access ..
 }
-class "representation.builtin_types.primitive_types.\nString" as String  [[bmm:representation.builtin_types.primitive_types/String]] #FDFDFD {
-}
-abstract class "representation.builtin_types.\nEnumeration<T>" as Enumeration  [[bmm:representation.builtin_types/Enumeration]] #FDFDFD {
-}
 class "languages.bel.statement.\nASSERTION" as ASSERTION  [[bmm:languages.bel.statement/ASSERTION]] #FDFDFD {
+}
+abstract class "representation.builtin_types.\nEnumeration<String>" as Enumeration_String  [[bmm:representation.builtin_types/Enumeration]] #FDFDFD {
 }
 
 EXPR_UNARY_OPERATOR *--> "1 operand" EXPRESSION

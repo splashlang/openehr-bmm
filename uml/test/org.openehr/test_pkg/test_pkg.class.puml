@@ -22,6 +22,8 @@ WHOLE -[#gray]up-|> LOCATABLE
 
 CAR_BODY_PART -[#gray]up-|> LOCATABLE
 
+TEST_MAGNITUDE_STATUS -[#gray]up-|> Enumeration_String
+
 SOME_TYPE -[#gray]up-|> LOCATABLE
 
 MULTIPLICITY_OBJECT -[#gray]up-|> LOCATABLE
@@ -29,6 +31,8 @@ MULTIPLICITY_OBJECT -[#gray]up-|> LOCATABLE
 ENGINE_PART_ITEM -[#gray]up-|> LOCATABLE
 
 SUPPLIER -[#gray]up-|> LOCATABLE
+
+NAME_PART -[#gray]up-|> Enumeration_String
 
 RIM -[#gray]up-|> LOCATABLE
 
@@ -61,10 +65,6 @@ class CAR [[bmm:test.test_pkg/CAR]] {
         .. access ..
         .. infrastructure ..
         parent : LOCATABLE
-        item_at_path(a_path: String): Any
-        items_at_path(a_path: String): List<Any>
-        path_exists(a_path: String): Boolean
-        path_of_item(a_loc: PATHABLE): String
 }
 
 class ENGINE_PART [[bmm:test.test_pkg/ENGINE_PART]] {
@@ -79,20 +79,12 @@ class TEST_ENTRY [[bmm:test.test_pkg/TEST_ENTRY]] {
         item :? DATA_VALUE
         .. infrastructure ..
         parent : LOCATABLE
-        item_at_path(a_path: String): Any
-        items_at_path(a_path: String): List<Any>
-        path_exists(a_path: String): Boolean
-        path_of_item(a_loc: PATHABLE): String
 }
 
 class MIXED_GENERIC_PARAM_TYPE [[bmm:test.test_pkg/MIXED_GENERIC_PARAM_TYPE]] {
         .. access ..
         .. infrastructure ..
         parent : LOCATABLE
-        item_at_path(a_path: String): Any
-        items_at_path(a_path: String): List<Any>
-        path_exists(a_path: String): Boolean
-        path_of_item(a_loc: PATHABLE): String
 }
 
 class GENERIC_CHILD_OPEN_T<T:SUPPLIER> [[bmm:test.test_pkg/GENERIC_CHILD_OPEN_T]] {
@@ -106,10 +98,6 @@ class GENERIC_PARENT<T:SUPPLIER, U:SUPPLIER> [[bmm:test.test_pkg/GENERIC_PARENT]
         property_b :? U:SUPPLIER
         .. infrastructure ..
         parent : LOCATABLE
-        item_at_path(a_path: String): Any
-        items_at_path(a_path: String): List<Any>
-        path_exists(a_path: String): Boolean
-        path_of_item(a_loc: PATHABLE): String
 }
 
 class TEST_ELEMENT [[bmm:test.test_pkg/TEST_ELEMENT]] {
@@ -121,10 +109,6 @@ class TEST_ELEMENT [[bmm:test.test_pkg/TEST_ELEMENT]] {
 abstract class TEST_ITEM [[bmm:test.test_pkg/TEST_ITEM]] {
         .. infrastructure ..
         parent : LOCATABLE
-        item_at_path(a_path: String): Any
-        items_at_path(a_path: String): List<Any>
-        path_exists(a_path: String): Boolean
-        path_of_item(a_loc: PATHABLE): String
 }
 
 class BOOK [[bmm:test.test_pkg/BOOK]] {
@@ -133,10 +117,6 @@ class BOOK [[bmm:test.test_pkg/BOOK]] {
         title : String
         .. infrastructure ..
         parent : LOCATABLE
-        item_at_path(a_path: String): Any
-        items_at_path(a_path: String): List<Any>
-        path_exists(a_path: String): Boolean
-        path_of_item(a_loc: PATHABLE): String
 }
 
 class RANGE_OF_INTERVAL_OF_QUANTITY [[bmm:test.test_pkg/RANGE_OF_INTERVAL_OF_QUANTITY]] {
@@ -148,10 +128,6 @@ class WHEEL [[bmm:test.test_pkg/WHEEL]] {
         description :? String
         .. infrastructure ..
         parent : LOCATABLE
-        item_at_path(a_path: String): Any
-        items_at_path(a_path: String): List<Any>
-        path_exists(a_path: String): Boolean
-        path_of_item(a_loc: PATHABLE): String
 }
 
 class WHOLE [[bmm:test.test_pkg/WHOLE]] {
@@ -273,19 +249,11 @@ class WHOLE [[bmm:test.test_pkg/WHOLE]] {
         any_attr_5 :? Any
         .. infrastructure ..
         parent : LOCATABLE
-        item_at_path(a_path: String): Any
-        items_at_path(a_path: String): List<Any>
-        path_exists(a_path: String): Boolean
-        path_of_item(a_loc: PATHABLE): String
 }
 
 class CAR_BODY_PART [[bmm:test.test_pkg/CAR_BODY_PART]] {
         .. infrastructure ..
         parent : LOCATABLE
-        item_at_path(a_path: String): Any
-        items_at_path(a_path: String): List<Any>
-        path_exists(a_path: String): Boolean
-        path_of_item(a_loc: PATHABLE): String
 }
 
 enum TEST_MAGNITUDE_STATUS [[bmm:test.test_pkg/TEST_MAGNITUDE_STATUS]] {
@@ -325,10 +293,6 @@ class SOME_TYPE [[bmm:test.test_pkg/SOME_TYPE]] {
         qty_interval_attr_2 :? DV_INTERVAL<DV_QUANTITY>
         .. infrastructure ..
         parent : LOCATABLE
-        item_at_path(a_path: String): Any
-        items_at_path(a_path: String): List<Any>
-        path_exists(a_path: String): Boolean
-        path_of_item(a_loc: PATHABLE): String
 }
 
 class MULTIPLICITY_OBJECT [[bmm:test.test_pkg/MULTIPLICITY_OBJECT]] {
@@ -337,10 +301,6 @@ class MULTIPLICITY_OBJECT [[bmm:test.test_pkg/MULTIPLICITY_OBJECT]] {
         string_list :? List<String>
         .. infrastructure ..
         parent : LOCATABLE
-        item_at_path(a_path: String): Any
-        items_at_path(a_path: String): List<Any>
-        path_exists(a_path: String): Boolean
-        path_of_item(a_loc: PATHABLE): String
 }
 
 class TEST_REFERENCE_RANGE<T:DV_ORDERED> [[bmm:test.test_pkg/TEST_REFERENCE_RANGE]] {
@@ -354,10 +314,6 @@ class ENGINE_PART_ITEM [[bmm:test.test_pkg/ENGINE_PART_ITEM]] {
         type :? String
         .. infrastructure ..
         parent : LOCATABLE
-        item_at_path(a_path: String): Any
-        items_at_path(a_path: String): List<Any>
-        path_exists(a_path: String): Boolean
-        path_of_item(a_loc: PATHABLE): String
 }
 
 abstract class SUPPLIER [[bmm:test.test_pkg/SUPPLIER]] {
@@ -365,10 +321,6 @@ abstract class SUPPLIER [[bmm:test.test_pkg/SUPPLIER]] {
         abstract_prop :? String
         .. infrastructure ..
         parent : LOCATABLE
-        item_at_path(a_path: String): Any
-        items_at_path(a_path: String): List<Any>
-        path_exists(a_path: String): Boolean
-        path_of_item(a_loc: PATHABLE): String
 }
 
 enum NAME_PART [[bmm:test.test_pkg/NAME_PART]] {
@@ -390,10 +342,6 @@ class RIM [[bmm:test.test_pkg/RIM]] {
         hubcap :? String
         .. infrastructure ..
         parent : LOCATABLE
-        item_at_path(a_path: String): Any
-        items_at_path(a_path: String): List<Any>
-        path_exists(a_path: String): Boolean
-        path_of_item(a_loc: PATHABLE): String
 }
 
 class TEST_CLUSTER [[bmm:test.test_pkg/TEST_CLUSTER]] {
@@ -406,10 +354,6 @@ class CAR_BODY [[bmm:test.test_pkg/CAR_BODY]] {
         description :? String
         .. infrastructure ..
         parent : LOCATABLE
-        item_at_path(a_path: String): Any
-        items_at_path(a_path: String): List<Any>
-        path_exists(a_path: String): Boolean
-        path_of_item(a_loc: PATHABLE): String
 }
 
 class CHAPTER [[bmm:test.test_pkg/CHAPTER]] {
@@ -417,10 +361,6 @@ class CHAPTER [[bmm:test.test_pkg/CHAPTER]] {
         title : String
         .. infrastructure ..
         parent : LOCATABLE
-        item_at_path(a_path: String): Any
-        items_at_path(a_path: String): List<Any>
-        path_exists(a_path: String): Boolean
-        path_of_item(a_loc: PATHABLE): String
 }
 
 class SUPPLIER_A [[bmm:test.test_pkg/SUPPLIER_A]] {
@@ -430,9 +370,7 @@ class SUPPLIER_A [[bmm:test.test_pkg/SUPPLIER_A]] {
 }
 abstract class "representation.data_marking.\nLOCATABLE" as LOCATABLE  [[bmm:representation.data_marking/LOCATABLE]] #FDFDFD {
 }
-class "representation.builtin_types.primitive_types.\nString" as String  [[bmm:representation.builtin_types.primitive_types/String]] #FDFDFD {
-}
-abstract class "representation.builtin_types.\nEnumeration<T>" as Enumeration  [[bmm:representation.builtin_types/Enumeration]] #FDFDFD {
+abstract class "representation.builtin_types.\nEnumeration<String>" as Enumeration_String  [[bmm:representation.builtin_types/Enumeration]] #FDFDFD {
 }
 
 CAR *--> "0..1 body" CAR_BODY

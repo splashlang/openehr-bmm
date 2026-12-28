@@ -6,6 +6,8 @@ skinparam citedClassColor #FDFDFD
 
 BMM_SCHEMA -[#gray]up-|> BMM_MODEL_METADATA
 
+BMM_SCHEMA_STATE -[#gray]up-|> Enumeration_String
+
 BMM_MODEL -[#gray]up-|> BMM_MODEL_METADATA
 
 abstract class BMM_SCHEMA_DESCRIPTOR [[bmm:languages.bmm.bmm_model.schema/BMM_SCHEMA_DESCRIPTOR]] {
@@ -43,9 +45,7 @@ class "languages.bmm.bmm_model.model.\nBMM_MODEL_METADATA" as BMM_MODEL_METADATA
 }
 class "languages.bmm.bmm_model.model.\nBMM_INCLUDE_SPEC" as BMM_INCLUDE_SPEC  [[bmm:languages.bmm.bmm_model.model/BMM_INCLUDE_SPEC]] #FDFDFD {
 }
-class "representation.builtin_types.primitive_types.\nString" as String  [[bmm:representation.builtin_types.primitive_types/String]] #FDFDFD {
-}
-abstract class "representation.builtin_types.\nEnumeration<T>" as Enumeration  [[bmm:representation.builtin_types/Enumeration]] #FDFDFD {
+abstract class "representation.builtin_types.\nEnumeration<String>" as Enumeration_String  [[bmm:representation.builtin_types/Enumeration]] #FDFDFD {
 }
 
 BMM_SCHEMA_DESCRIPTOR *--> "0..1 bmm_schema" BMM_SCHEMA

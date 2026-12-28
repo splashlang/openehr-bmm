@@ -4,7 +4,19 @@ skinparam groupInheritance 2
 skinparam citedClassColor #FDFDFD
 
 
+TREND_KIND -[#gray]up-|> Enumeration_String
+
+TASK_STATUS -[#gray]up-|> Enumeration_String
+
+MATH_FUNCTION_KIND -[#gray]up-|> Enumeration_String
+
 OPENEHR_DEFINITIONS -[#gray]up-|> BASIC_DEFINITIONS
+
+TERMINOLOGY_STATUS -[#gray]up-|> Enumeration_String
+
+VALIDITY_KIND -[#gray]up-|> Enumeration_String
+
+VERSION_STATUS -[#gray]up-|> Enumeration_String
 
 class BASIC_DEFINITIONS [[bmm:representation.definitions/BASIC_DEFINITIONS]] {
         .. infrastructure ..
@@ -173,9 +185,7 @@ enum VERSION_STATUS [[bmm:representation.definitions/VERSION_STATUS]] {
         released
         build
 }
-class "representation.builtin_types.primitive_types.\nString" as String  [[bmm:representation.builtin_types.primitive_types/String]] #FDFDFD {
-}
-abstract class "representation.builtin_types.\nEnumeration<T>" as Enumeration  [[bmm:representation.builtin_types/Enumeration]] #FDFDFD {
+abstract class "representation.builtin_types.\nEnumeration<String>" as Enumeration_String  [[bmm:representation.builtin_types/Enumeration]] #FDFDFD {
 }
 
 CODE_SET *--> "0..* codes" CODE

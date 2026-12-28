@@ -43,10 +43,6 @@ class PARTY_IDENTITY [[bmm:foundation.demographic/PARTY_IDENTITY]] {
         purpose: DV_TEXT
         .. infrastructure ..
         parent : LOCATABLE
-        item_at_path(a_path: String): Any
-        items_at_path(a_path: String): List<Any>
-        path_exists(a_path: String): Boolean
-        path_of_item(a_loc: PATHABLE): String
 }
 
 class PERSON [[bmm:foundation.demographic/PERSON]] {
@@ -66,10 +62,6 @@ class ADDRESS [[bmm:foundation.demographic/ADDRESS]] {
         type: DV_TEXT
         .. infrastructure ..
         parent : LOCATABLE
-        item_at_path(a_path: String): Any
-        items_at_path(a_path: String): List<Any>
-        path_exists(a_path: String): Boolean
-        path_of_item(a_loc: PATHABLE): String
 }
 
 class CAPABILITY [[bmm:foundation.demographic/CAPABILITY]] {
@@ -78,10 +70,6 @@ class CAPABILITY [[bmm:foundation.demographic/CAPABILITY]] {
         time_validity :? DV_INTERVAL<DV_DATE>
         .. infrastructure ..
         parent : LOCATABLE
-        item_at_path(a_path: String): Any
-        items_at_path(a_path: String): List<Any>
-        path_exists(a_path: String): Boolean
-        path_of_item(a_loc: PATHABLE): String
 }
 
 abstract class PARTY [[bmm:foundation.demographic/PARTY]] {
@@ -90,10 +78,6 @@ abstract class PARTY [[bmm:foundation.demographic/PARTY]] {
         type: DV_TEXT
         .. infrastructure ..
         parent : LOCATABLE
-        item_at_path(a_path: String): Any
-        items_at_path(a_path: String): List<Any>
-        path_exists(a_path: String): Boolean
-        path_of_item(a_loc: PATHABLE): String
 }
 
 class AGENT [[bmm:foundation.demographic/AGENT]] {
@@ -110,10 +94,6 @@ class CONTACT [[bmm:foundation.demographic/CONTACT]] {
         purpose: DV_TEXT
         .. infrastructure ..
         parent : LOCATABLE
-        item_at_path(a_path: String): Any
-        items_at_path(a_path: String): List<Any>
-        path_exists(a_path: String): Boolean
-        path_of_item(a_loc: PATHABLE): String
 }
 
 class ORGANISATION [[bmm:foundation.demographic/ORGANISATION]] {
@@ -132,10 +112,6 @@ class PARTY_RELATIONSHIP [[bmm:foundation.demographic/PARTY_RELATIONSHIP]] {
         type: DV_TEXT
         .. infrastructure ..
         parent : LOCATABLE
-        item_at_path(a_path: String): Any
-        items_at_path(a_path: String): List<Any>
-        path_exists(a_path: String): Boolean
-        path_of_item(a_loc: PATHABLE): String
 }
 class "representation.identification.\nOBJECT_REF<T>" as OBJECT_REF  [[bmm:representation.identification/OBJECT_REF]] #FDFDFD {
 }

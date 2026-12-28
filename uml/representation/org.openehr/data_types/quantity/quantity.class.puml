@@ -8,15 +8,15 @@ DV_ORDERED -[#gray]up-|> DATA_VALUE
 
 DV_ORDERED -[#gray]up-|> Ordered
 
+MAGNITUDE_STATUS -[#gray]up-|> Enumeration_String
+
 DV_INTERVAL -[#gray]up-|> DATA_VALUE
 
 DV_INTERVAL -[#gray]up-|> Interval
 
+PROPORTION_KIND -[#gray]up-|> Enumeration_Integer
+
 Temporal -[#gray]up-|> Ordered
-
-String -[#gray]up-|> Ordered
-
-Ordered_Numeric -[#gray]up-|> Ordered
 
 DV_ORDINAL -[#gray]up-|> DV_ORDERED
 
@@ -25,8 +25,6 @@ DV_SCALE -[#gray]up-|> DV_ORDERED
 DV_QUANTIFIED -[#gray]up-|> DV_ORDERED
 
 Iso8601_type -[#gray]up-|> Temporal
-
-Integer -[#gray]up-|> Ordered_Numeric
 
 DV_AMOUNT -[#gray]up-|> DV_QUANTIFIED
 
@@ -210,19 +208,15 @@ abstract class "representation.data_types.\nDATA_VALUE" as DATA_VALUE  [[bmm:rep
 }
 abstract class "representation.builtin_types.primitive_types.\nOrdered" as Ordered  [[bmm:representation.builtin_types.primitive_types/Ordered]] #FDFDFD {
 }
-class "representation.builtin_types.primitive_types.\nString" as String  [[bmm:representation.builtin_types.primitive_types/String]] #FDFDFD {
-}
-abstract class "representation.builtin_types.\nEnumeration<T>" as Enumeration  [[bmm:representation.builtin_types/Enumeration]] #FDFDFD {
-}
 abstract class "representation.builtin_types.interval.\nInterval<T:Ordered>" as Interval  [[bmm:representation.builtin_types.interval/Interval]] #FDFDFD {
-}
-class "representation.builtin_types.primitive_types.\nInteger" as Integer  [[bmm:representation.builtin_types.primitive_types/Integer]] #FDFDFD {
 }
 abstract class "representation.builtin_types.time.\nIso8601_type" as Iso8601_type  [[bmm:representation.builtin_types.time/Iso8601_type]] #FDFDFD {
 }
 abstract class "representation.builtin_types.time.\nTemporal" as Temporal  [[bmm:representation.builtin_types.time/Temporal]] #FDFDFD {
 }
-abstract class "representation.builtin_types.primitive_types.\nOrdered_Numeric" as Ordered_Numeric  [[bmm:representation.builtin_types.primitive_types/Ordered_Numeric]] #FDFDFD {
+abstract class "representation.builtin_types.\nEnumeration<String>" as Enumeration_String  [[bmm:representation.builtin_types/Enumeration]] #FDFDFD {
+}
+abstract class "representation.builtin_types.\nEnumeration<Integer>" as Enumeration_Integer  [[bmm:representation.builtin_types/Enumeration]] #FDFDFD {
 }
 
 REFERENCE_RANGE *--> "1 range" DV_INTERVAL

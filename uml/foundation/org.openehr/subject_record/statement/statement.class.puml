@@ -6,7 +6,11 @@ skinparam citedClassColor #FDFDFD
 
 ISM_TRANSITION -[#gray]up-|> PATHABLE
 
+INSTRUCTION_EXECUTION_STATE -[#gray]up-|> Enumeration_String
+
 INSTRUCTION_DETAILS -[#gray]up-|> PATHABLE
+
+INSTRUCTION_EXECUTION_TRANSITION -[#gray]up-|> Enumeration_String
 
 LOCATABLE -[#gray]up-|> PATHABLE
 
@@ -42,10 +46,6 @@ class ISM_TRANSITION [[bmm:foundation.subject_record.statement/ISM_TRANSITION]] 
         reason :? List<DV_TEXT>
         .. infrastructure ..
         parent : LOCATABLE
-        item_at_path(a_path: String): Any
-        items_at_path(a_path: String): List<Any>
-        path_exists(a_path: String): Boolean
-        path_of_item(a_loc: PATHABLE): String
 }
 
 class ACTIVITY [[bmm:foundation.subject_record.statement/ACTIVITY]] {
@@ -55,10 +55,6 @@ class ACTIVITY [[bmm:foundation.subject_record.statement/ACTIVITY]] {
         action_archetype_id : String
         .. infrastructure ..
         parent : LOCATABLE
-        item_at_path(a_path: String): Any
-        items_at_path(a_path: String): List<Any>
-        path_exists(a_path: String): Boolean
-        path_of_item(a_loc: PATHABLE): String
 }
 
 enum INSTRUCTION_EXECUTION_STATE [[bmm:foundation.subject_record.statement/INSTRUCTION_EXECUTION_STATE]] {
@@ -81,10 +77,6 @@ class INSTRUCTION_DETAILS [[bmm:foundation.subject_record.statement/INSTRUCTION_
         wf_details :? ITEM_STRUCTURE
         .. infrastructure ..
         parent : LOCATABLE
-        item_at_path(a_path: String): Any
-        items_at_path(a_path: String): List<Any>
-        path_exists(a_path: String): Boolean
-        path_of_item(a_loc: PATHABLE): String
 }
 
 enum INSTRUCTION_EXECUTION_TRANSITION [[bmm:foundation.subject_record.statement/INSTRUCTION_EXECUTION_TRANSITION]] {
@@ -152,13 +144,11 @@ abstract class "representation.data_marking.\nPATHABLE" as PATHABLE  [[bmm:repre
 }
 abstract class "representation.data_marking.\nLOCATABLE" as LOCATABLE  [[bmm:representation.data_marking/LOCATABLE]] #FDFDFD {
 }
-class "representation.builtin_types.primitive_types.\nString" as String  [[bmm:representation.builtin_types.primitive_types/String]] #FDFDFD {
-}
-abstract class "representation.builtin_types.\nEnumeration<T>" as Enumeration  [[bmm:representation.builtin_types/Enumeration]] #FDFDFD {
-}
 abstract class "foundation.subject_record.composition.\nCONTENT_ITEM" as CONTENT_ITEM  [[bmm:foundation.subject_record.composition/CONTENT_ITEM]] #FDFDFD {
 }
 class "foundation.physical_entity.occurrent.\nPARTICIPATION" as PARTICIPATION  [[bmm:foundation.physical_entity.occurrent/PARTICIPATION]] #FDFDFD {
+}
+abstract class "representation.builtin_types.\nEnumeration<String>" as Enumeration_String  [[bmm:representation.builtin_types/Enumeration]] #FDFDFD {
 }
 
 ENTRY *--> "0..* other_participations" PARTICIPATION
